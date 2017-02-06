@@ -10,3 +10,5 @@
               <dt>Close</dt>
                 <dd>- If it's true connecting will closed.</dd>
             </dl>
+<strong>Return value:</strong>
+            This method returns TRUE in case of success, else it returns FALSE.
