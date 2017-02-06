@@ -1,0 +1,12 @@
+<h2>FetchArray</h2>
+            This method returns array with values of current row of table.
+            Syntax:<br />
+            <code>$object->fetchArray([$result])</code>
+            <dl>
+              <dt>Object</dt>
+                <dd>- Object of extension.</dd>
+              <dt>Result</dt>
+                <dd>- Database result, if it's not mentioned, this method will use result from last call of method select, selectWhere, selectJoin, exists, queryf or query.</dd>
+            </dl>
+            <strong>Return value:</strong>
+            This method returns array with values of current row of table.
