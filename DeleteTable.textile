@@ -1,0 +1,10 @@
+<h2>DeleteTable</h2>
+            This method deletes table.
+            Syntax:<br />
+            <code>$object->deleteTable(string $table)</code>
+            <dl>
+              <dt>Object</dt>
+                <dd>- Object of extension.</dd>
+              <dt>Table</dt>
+                <dd>- Name of the table to delete.</dd>
+            </dl>
