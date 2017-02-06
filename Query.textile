@@ -1,0 +1,12 @@
+<h2>Query</h2>
+            This method executes SQL query.
+            Syntax:<br />
+            <code>$object->query(string $sqlCommand)</code>
+            <dl>
+              <dt>object</dt>
+                <dd>- Object of extension.</dd>
+              <dt>sqlCommand</dt>
+                <dd>- SQL query.</dd>
+            </dl>
+            <strong>Return value:</strong><br />
+            MySQL code of resuult.
