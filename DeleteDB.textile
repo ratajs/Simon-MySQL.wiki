@@ -1,0 +1,12 @@
+<h2>DeleteDB</h2>
+            This method deletes database.
+            Syntax:<br />
+            <code>$object->deleteDB(string $database[, string $close = false])</code>
+            <dl>
+              <dt>Object</dt>
+                <dd>- Object of extension.</dd>
+              <dt>Database</dt>
+                <dd>- Database to delete.</dd>
+              <dt>Close</dt>
+                <dd>- If it's true connecting will closed.</dd>
+            </dl>
