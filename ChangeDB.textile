@@ -1,0 +1,10 @@
+<h2>ChangeDB</h2>
+            This method changes selected database.
+            Syntax:<br />
+            <code>$object->changeDB(string $database)</code>
+            <dl>
+              <dt>Object</dt>
+                <dd>- Object of extension.</dd>
+              <dt>Database</dt>
+                <dd>- Database name. Write <code>create[</code><i>database name</i><code>]</code> to create new database.</dd>
+            </dl>
