@@ -1,0 +1,10 @@
+<h2>Charset</h2>
+            This method sets character set.
+            Syntax:<br />
+            <code>$object->charset(string $charset)</code>
+            <dl>
+              <dt>object</dt>
+                <dd>- Object of extension.</dd>
+              <dt>charset</dt>
+                <dd>- Charset(E. G.: utf8, latin1, latin2, utf8mb4, utf16, utf16le, cp1250, ascii. You will find complete list of charsets on <a href="http://dev.mysql.com/doc/refman/5.7/en/charset-charsets.html" target="_blank">this</a> site.)</dd>
+            </dl>
