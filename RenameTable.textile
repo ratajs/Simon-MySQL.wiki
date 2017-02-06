@@ -1,0 +1,12 @@
+<h2>RenameTable</h2>
+            This method renames table.
+            Syntax:<br />
+            <code>$object->renameTable(string $table, string $newName)</code>
+            <dl>
+              <dt>Object</dt>
+                <dd>- Object of extension.</dd>
+              <dt>Table</dt>
+                <dd>- Old table name.</dd>
+              <dt>NewName</dt>
+                <dd>- New table name.</dd>
+            </dl>
