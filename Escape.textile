@@ -1,0 +1,12 @@
+<h2>Escape</h2>
+            This method escapes all dangerous characters.
+            Syntax:<br />
+            <code>$object->escape(string $string)</code>
+            <dl>
+              <dt>object</dt>
+                <dd>- Object of extension.</dd>
+              <dt>string</dt>
+                <dd>- Text.</dd>
+            </dl>
+            <strong>Return value:</strong>
+            Escaped text.
