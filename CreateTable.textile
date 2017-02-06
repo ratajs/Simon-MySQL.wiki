@@ -1,0 +1,22 @@
+<h2>CreateTable</h2>
+            This method creates table.
+            Syntax:<br />
+            <code>$object->createTable(string $table, array $names, array $types, array $lenghts[, string $primary = NULL[, array $uniques = array()[, array $others = array()]]])</code>
+            <dl>
+              <dt>Object</dt>
+                <dd>- Object of extension.</dd>
+              <dt>Table</dt>
+                <dd>- Table name.</dd>
+              <dt>Names</dt>
+                <dd>- Array of column names.</dd>
+              <dt>Types</dt>
+                <dd>- Array of column types (int or bigint for number, varchar for text...).</dd>
+              <dt>Lengths</dt>
+                <dd>- Array of maxlenghts, in case of INT type, value can be empty.</dd>
+              <dt>Primary</dt>
+                <dd>- Name of column, which will have <a href="http://www.w3schools.com/sql/sql_primarykey.asp" target="_blank">PRIMARY key</a>.</dd>
+              <dt>Uniques</dt>
+                <dd>- Array of column names, which will have <a href="http://www.w3schools.com/sql/sql_unique.asp" target="_blank">UNIQUE key</a>.</dd>
+              <dt>Others</dt>
+                <dd>- Array of additional parameters of columns, E. G. <a href="http://www.w3schools.com/sql/sql_autoincrement.asp" target="_blank">A_I</a>.</dd>
+            </dl>
