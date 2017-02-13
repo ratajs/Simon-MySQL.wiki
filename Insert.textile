@@ -1,0 +1,18 @@
+<h2>Insert</h2>
+            This method inserts data into table.
+            Syntax:<br />
+            <code>$object->insert(string $table, array $values[, array $cols = array()[, bool $retId = false]])</code>
+            <dl>
+              <dt>Object</dt>
+                <dd>- Object of extension.</dd>
+              <dt>Table</dt>
+                <dd>- Table name.</dd>
+              <dt>Values</dt>
+                <dd>- Array with values of rows in right order.</dd>
+              <dt>Cols</dt>
+                <dd>- Array with elements which're going to insert. If it's <code>array()</code> all columns're going to insert.</dd>
+              <dt>RetId</dt>
+                <dd>- If it's <code>TRUE</code>, this method returns value of column with auto_increment feature.</dd>
+            </dl>
+            <strong>Return value:</strong>
+            If <strong><em>retId</em></strong> is <code>TRUE</code>, this method returns value of column with auto_increment.
