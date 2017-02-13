@@ -1,0 +1,24 @@
+<h2>SelectJoin</h2>
+            This method <a href="http://http://www.w3schools.com/sql/sql_join.asp">connects two tables</a> and executes query.
+            Syntax:<br />
+            <code>$object->selectJoin(string $table, string $join, mixed $array[, bool $all = true[, int $joinType = 0[, string $order = NULL[, string $orderType = "ASC"[, array $cols = array("*")]]]]])</code>
+            <dl>
+              <dt>Object</dt>
+                <dd>- Object of extension.</dd>
+              <dt>Table</dt>
+                <dd>- Table name.</dd>
+              <dt>Join</dt>
+                <dd>- Connected table</dd>
+              <dt>Array</dt>
+                <dd>- String of SQL condition or array, where key is column name and value is its value. When all respectively one is true, this row se vybere.</dd>
+              <dt>All</dt>
+                <dd>- If it's <code>TRUE</code>, row will be selected only when all conditions are true, else row will be selected when whichever condition is true.</dd>
+              <dt>JoinType</dt>
+                <dd>- Behavior, when one row won't find match. If it's <code>0</code>, (INNER), then this row won't be selected. If it's <code>1</code>(LEFT), then will be selected existing part in first table and missing part will be NULL. If it's <code>2</code>(RIGHT), then will be selected existing part in connected table and missing part will be NULL. If it's <code>3</code>(FULL), then existing part will be selected and missing part will be NULL.</dt>
+              <dt>Order</dt>
+                <dd>- Name of column, which will be order argument. If it's NULL, order argumant will be time of adding.</dd>
+              <dt>OrderType</dt>
+                <dd>- ASC or DESC, order direction.</dd>
+              <dt>Cols</dt>
+                <dd>- List of columns with values, which will fetch(), fetchArray() or fetchAll() method return. If it's <code>array("*")</code>, these methods will return all columns.</dd>
+            </dl>
