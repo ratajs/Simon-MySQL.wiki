@@ -1,0 +1,16 @@
+<h2>Read</h2>
+            Read data from table.
+            Syntax:<br />
+            <code>$object->read(string $table[, mixed $array[, bool $all = true]])</code>
+            <dl>
+              <dt>Object</dt>
+                <dd>- Object of extension.</dd>
+              <dt>Table</dt>
+                <dd>- Table name.</dd>
+              <dt>Array</dt>
+                <dd>- String of SQL condition or array, where key is column name and value is its value. When all respectively one is true, this row se vybere. Pokud není zadáno, vyberou se všechny řádky z dané of table.</dd>
+              <dt>All</dt>
+                <dd>- If it's <code>TRUE</code>, row will be selected only when all conditions are true, else row will be selected when whichever condition is true.</dd>
+            </dl>
+            <strong>Return value:</strong>
+            If the row doesn't exist, this method will return false <code>FALSE</code>, if is existing just one this row, this method returns object from this row like fetch method else, this method returns array with objects from all selected rows (like fetchAll method).
