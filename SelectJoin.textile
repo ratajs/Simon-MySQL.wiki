@@ -10,7 +10,7 @@
               <dt>Join</dt>
                 <dd>- Connected table</dd>
               <dt>Array</dt>
-                <dd>- String of SQL condition or array, where key is column name and value is its value. When all respectively one is true, this row se vybere.</dd>
+                <dd>- String of SQL condition or array, where key is column name and value is its value. When all respectively one is true, this row is going to return.</dd>
               <dt>All</dt>
                 <dd>- If it's <code>TRUE</code>, row will be selected only when all conditions are true, else row will be selected when whichever condition is true.</dd>
               <dt>JoinType</dt>
