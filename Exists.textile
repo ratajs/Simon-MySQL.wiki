@@ -1,0 +1,16 @@
+<h2>Exists</h2>
+            Tests if row is existing.
+            Syntax:<br />
+            <code>$object->exists(string $table, mixed $array, bool $all)</code>
+            <dl>
+              <dt>Object</dt>
+                <dd>- Object of extension.</dd>
+              <dt>Table</dt>
+                <dd>- Table name.</dd>
+              <dt>Array</dt>
+                <dd>- String of SQL condition or array, where key is column name and value is its value. When all respectively one is true, vrĂˇtĂ­ <code>TRUE</code>.</dd>
+              <dt>All</dt>
+                <dd>- If it's <code>TRUE</code>, this method will return true only when all conditions are true, else this method will return true when whichever condition is true.</dd>
+            </dl>
+            <strong>Return value:</strong>
+            This method returns <code>TRUE</code> or <code>FALSE</code>, if the row is right now existing.
