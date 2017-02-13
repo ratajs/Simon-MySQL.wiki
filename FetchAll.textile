@@ -1,0 +1,12 @@
+<h2>FetchAll</h2>
+            This method returns data about all rows of table.
+            Syntax:<br />
+            <code>$object->fetchAll([$result])</code>
+            <dl>
+              <dt>Object</dt>
+                <dd>- Object of extension.</dd>
+              <dt>Result</dt>
+                <dd>- Database result, if it's not mentioned, this method will use result from last call of method select, selectWhere, selectJoin, exists, queryf or query.</dd>
+            </dl>
+            <strong>Return value:</strong>
+            This method returns array with objects with values from row of table, whose number is equal to array key.
