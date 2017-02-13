@@ -1,0 +1,17 @@
+<h2>Update</h2>
+            This method changes one row of table.
+            Syntax:<br />
+            <code>$object->update(string $table, array $arr, array $values[, bool $all = true])</code>
+            <dl>
+              <dt>Object</dt>
+                <dd>- Object of extension.</dd>
+              <dt>Table</dt>
+                <dd>- Table name.</dd>
+              <dt>Arr</dt>
+                <dd>- String of SQL condition or array, where key is column name and value is its value. When all respectively one is true, this row se změní.</dd>
+              <dt>Values</dt>
+                <dd>- Array, where key is column name and value id new value or this column.</dd>
+              <dt>All</dt>
+                <dd>- Row will be updated only when all conditions are true, else row will be updated when whichever condition is true.</dd>
+            </dl>
+          </div>
