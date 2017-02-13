@@ -1,0 +1,20 @@
+<h2>SelectWhere</h2>
+            This method returns and saves code of query SELECT, this query finds data saved in the table.
+            Syntax:<br />
+            <code>$object->selectWhere(string $table, mixed $array[, bool $all = true[, string $order = NULL[, string $orderType = "ASC"[, array $cols = array("*")]]]])</code>
+            <dl>
+              <dt>Object</dt>
+                <dd>- Object of extension.</dd>
+              <dt>Table</dt>
+                <dd>- Table name.</dd>
+              <dt>Array</dt>
+                <dd>- String of SQL condition or array, where key is column name and value is its value. When all respectively one is true, this row is going to be selected.</dd>
+              <dt>All</dt>
+                <dd>- If it's <code>TRUE</code>, the row will be selected only when all conditions are true, else row will be selected when whichever condition is true.</dd>
+              <dt>Order</dt>
+                <dd>- Name of column, which will be order argument. If it's NULL, order argumant will be time of adding.</dd>
+              <dt>OrderType</dt>
+                <dd>- ASC or DESC, order direction.</dd>
+              <dt>Cols</dt>
+                <dd>- List of columns with values, which will fetch(), fetchArray() or fetchAll() method return. If it's <code>array("*")</code>, these methods will return all columns.</dd>
+            </dl>
