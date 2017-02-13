@@ -1,0 +1,12 @@
+<h2>Queryf</h2>
+            This method escapes parameters and executes query.
+            Syntax:<br />
+            <code>$object->queryf(string $prepare, array $array)</code>
+            <dl>
+              <dt>Object</dt>
+                <dd>- Object of extension.</dd>
+              <dt>Prepare</td>
+                <dd>- Query with wildcard characters <code>%0</code>, <code>%1</code>, <code>%2</code>...
+              <dt>Array</dt>
+                <dd>- Array with variables, which are going to escape and insert into query instead of wildcard characters.</dd>
+            </dl>
