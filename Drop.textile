@@ -1,0 +1,12 @@
+<h2>Drop</h2>
+            This method deletes a column in table.
+            Synatexe:<br />
+            <code>$object->drop(string $table, string $name)</code>
+            <dl>
+              <dt>Object</dt>
+                <dd>- Object of extension.</dd>
+              <dt>Table</dt>
+                <dd>- Table name.</dd>
+              <dt>Name</dt>
+                <dd>- Name of column, which is going to be deleted.</dd>
+            </dl>
