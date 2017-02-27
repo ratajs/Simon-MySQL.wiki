@@ -1,0 +1,14 @@
+<h2>Delete</h2>
+            This method deletes one row.
+            Syntax:<br />
+            <code>$object->delete(string $table, mixed $array[, bool $all = true])</code>
+            <dl>
+              <dt>Object</dt>
+                <dd>- Object of extension.</dd>
+              <dt>Table</dt>
+                <dd>- Table name.</dd>
+              <dt>Array</dt>
+                <dd>- String of SQL condition or array, where key is column name and value is its value. When all respectively one is true, this row is going to delete.</dd>
+              <dt>All</dt>
+                <dd>- If <code>TRUE</code>, row will be deleted only when all conditions are true, else row will be deleted when whichever is true.</dd>
+            </dl>
