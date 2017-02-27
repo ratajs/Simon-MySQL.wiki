@@ -1,0 +1,22 @@
+<h2>Add</h2>
+            This method adds new column into table.
+            Syntax:<br />
+            <code>$object->add(string $table, string $name, string $type, int $lenth, bool $null, string $where, string $key[, string $data = NULL])</code>
+            <dl>
+              <dt>Object</dt>
+                <dd>- Object of extension.</dd>
+              <dt>Table</dt>
+                <dd>- Table name.</dd>
+              <dt>Name</dt>
+                <dd>- Name of new column.</dd>
+              <dt>Type</dt>
+                <dd>- Type of new column, E. G. varchar for text or int alternatively bigint for number.</dd>
+              <dt>Null</dt>
+                <dd>- Boolean value, if value of column can be empty.</dd>
+              <dt>Where</dt>
+                <dd>- Before or after, where new column is going to insert.</dd>
+              <dt>Key</dt>
+                <dd>- Existing column, which new column is going to be before or after it.</dd>
+              <dt>Data</dt>
+                <dd>- Additional parameters in SQL language about new column.</dd>
+            </dl>
