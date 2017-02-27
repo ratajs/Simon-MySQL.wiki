@@ -1,0 +1,20 @@
+<h2>Change</h2>
+            This method changes a column in table.
+            Synatexe:<br />
+            <code>$object->change(string $table, string $name, string $newName, string $type, int $lenth, bool $null[, string $data = NULL])</code>
+            <dl>
+              <dt>Object</dt>
+                <dd>- Object of extension.</dd>
+              <dt>Table</dt>
+                <dd>- Table name.</dd>
+              <dt>Name</dt>
+                <dd>- Name of column.</dd>
+              <dt>NewName</dt>
+                <dd>- Column name.</dd>
+              <dt>Type</dt>
+                <dd>- Type of column, E. G. varchar for text or int alternatively bigint for number.</dd>
+              <dt>Null</dt>
+                <dd>- Boolean value if value of column can be empty.</dd>
+              <dt>Data</dt>
+                <dd>- Addition parameners in SQL language about this column.</dd>
+            </dl>
