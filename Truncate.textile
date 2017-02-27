@@ -1,0 +1,10 @@
+<h2>Truncate</h2>
+            This method deletes all table rows.
+            Syntax:<br />
+            <code>$object->truncate(string $table)</code>
+            <dl>
+              <dt>Object</dt>
+                <dd>- Object of extension.</dd>
+              <dt>Table</dt>
+                <dd>- Table name</dd>
+            </dl>
