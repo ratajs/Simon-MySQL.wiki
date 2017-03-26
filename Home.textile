@@ -1,3 +1,4 @@
+<img src="http://ratajs.nhx.cz/sMySQL.svg" alt="logo" height="200px" width="100px" align="left" />
 <h2>How to run extension</h2>
             First include extension file with include command.<br />
             Then create object of extension. If the parameters are missing this extension will use defaults from php.ini.
