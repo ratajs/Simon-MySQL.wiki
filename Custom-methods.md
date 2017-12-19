@@ -1,3 +1,7 @@
+**_This feature will only work in version for PHP 5.4 and newer_**
+
+***
+
 You can also define your own methods:
 
 
