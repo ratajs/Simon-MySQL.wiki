@@ -15,3 +15,5 @@ Then, call it as an array:
 
 
 `$obj->selectUser(['name' => $_POST['name'], 'pass' => hash("sha256", $_POST['password'])]);`
+
+The parameters will escape automaticaly.
