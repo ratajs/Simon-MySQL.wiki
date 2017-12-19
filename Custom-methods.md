@@ -11,7 +11,7 @@ Or with text variables:
 
 `$obj->selectUser = "SELECT * FROM users WHERE name LIKE '%name' AND password LIKE '%pass'";`
 
-Then, callit as an array:
+Then, call it as an array:
 
 
 `$obj->selectUser(['name' => $_POST['name'], 'pass' => hash("sha256", $_POST['password'])]);`
