@@ -1,7 +1,7 @@
 <img src="http://ratajs.nhx.cz/sMySQL.svg" alt="logo" height="200px" width="100px" align="left" />
 <h2>How to run extension</h2>
             First include extension file with include command.<br />
-            Then create object of extension. If the parameters are missing this extension will use defaults from php.ini.
+            Then create object of extension. If the parameters are missing, this extension will use defaults from php.ini.
             Syntax:<br />
             <code>new Smysql([string $host = NULL, string $user = NULL, string $password = NULL[, string $database = NULL]])</code><br />
             Or:<br />
@@ -14,7 +14,7 @@
               <dt>password</dt>
                 <dd>- Password.</dd>
               <dt>database</dt>
-                <dd>- Database name. Write <code>create[</code><i>database name</i><code>]</code> to create database.</dd>
+                <dd>- Database name. Write <code>create[</code><i>database name</i><code>]</code> to create new database.</dd>
               <dt>object</dt>
                 <dd>- Empty or undefined object, if it's mentioned, method won't return anything and object of extension will be saved in this variable.</dd>
             </dl>
