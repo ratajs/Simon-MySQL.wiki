@@ -1,4 +1,4 @@
-**_This feature will only work in version for PHP 5.4 and newer_**
+**_This feature will only work in smysql.php _**
 
 ***
 
